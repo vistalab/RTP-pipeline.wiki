@@ -1,4 +1,5 @@
 * [Introduction](Home)
 * [Parameter recommendation](Parameter-recommendations)
-    * [HCP](HCP)
-    * [GE-b2000](Computational-organization)
+    * [HCP-MS](HCP MS)
+    * [HCP-SS](HCP MS)
+    * [CNI-GE-2012]
