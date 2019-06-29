@@ -1,0 +1,1 @@
+# Recommended parameters for Siemens HCP Single Shell DWI acquisitions
