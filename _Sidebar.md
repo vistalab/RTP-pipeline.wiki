@@ -9,4 +9,5 @@
     * [Siemens 2015 MS](Siemens-2015-MS)
     * [Siemens 2012 SS](Siemens-2012-SS)
     * [Philips 2017 SS](Philips-2017)
+* [Reporting and citation](reporting-citation)
 * [TO-DO](TO-DO) 
