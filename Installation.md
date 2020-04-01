@@ -13,7 +13,7 @@ Follow [this instructions](https://github.com/singularityhub/docker2singularity)
 ## As part of the Flywheel platform
 * Requires a paid Flywheel account, usually provided by your institution.
 * If not available in the drop-down analysis gear list, ask your administration to install it. 
-## Directly within Matlab (not recommended). 
+## Directly within Matlab
 * Git clone this repository, prepare the input data and config files and run the RTP() function. 
 
 
