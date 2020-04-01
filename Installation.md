@@ -7,6 +7,7 @@ There are four ways to run (and hence install) RTP:
 * Launch this command:
 ```
 docker pull garikoitz/rtp-pipeline
+docker pull garikoitz/rtppreproc
 ```
 ## Singularity
 Follow [this instructions](https://github.com/singularityhub/docker2singularity) for converting Dockers to singularity. 
@@ -15,5 +16,6 @@ Follow [this instructions](https://github.com/singularityhub/docker2singularity)
 * If not available in the drop-down analysis gear list, ask your administration to install it. 
 ## Directly within Matlab
 * Git clone this repository, prepare the input data and config files and run the RTP() function. 
+* Not recommended and not supported, as there are other dependencies that we control on the Docker containers (for example, python and mrTrix)
 
 
