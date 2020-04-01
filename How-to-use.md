@@ -44,6 +44,31 @@ Create the folder (`mkdir $basedir/input/tractparams`) and paste the file inside
 Create a comma separated values called `tract_params.csv`. [Instructions in how to create/edit, here](https://github.com/vistalab/RTP-pipeline/wiki/How-to-edit-tractparams.csv). 
 
 
+## Config file
+If you are using Flywheel, there is no config file, the values are introduced in the GUI. The description of the fields here will be based on the information field in the GUI, but there might be some more information here. 
+
+If you are using a container, you will need to provide a config.json file to the docker container. Create a file locally, for example: `vim $basedir/yourLocalConfigFile.json` or using your favorite text editor. 
+
+You can copy and paste this config file:
+```
+
+```
+
+This is the detailed explanation of each variable:
+
+
+## How to run (only applies to containers)
+
+Once you have the folder structure with all the correct files and you have created your config file, you can execute the Docker container with the following command:
+```
+docker run -ti --rm \
+           -v $basedir/input:/flywheel/v0/input:ro  \
+           -v $basedir/output:/flywheel/v0/output  \
+           -v $basedir/yourLocalConfigFile.json:/flywheel/v0/config.json \
+           garikoitz/rtp-pipeline:4.2.6
+```
+
+
 
 
 
