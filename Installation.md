@@ -4,10 +4,11 @@ There are four ways to run (and hence install) RTP:
 
 ## Docker container
 * Install a docker client in your machine
-* Launch this command:
+* Launch these commands:
 ```
-docker pull garikoitz/rtp-pipeline
+docker pull garikoitz/freesurfer-recon-all-dev
 docker pull garikoitz/rtppreproc
+docker pull garikoitz/rtp-pipeline
 ```
 ## Singularity
 Follow [this instructions](https://github.com/singularityhub/docker2singularity) for converting Dockers to singularity. 
