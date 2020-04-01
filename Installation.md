@@ -10,6 +10,10 @@ docker pull garikoitz/freesurfer-recon-all-dev
 docker pull garikoitz/rtppreproc
 docker pull garikoitz/rtp-pipeline
 ```
+
+### Notes about Docker in Windows
+(Mengxing please edit this)
+
 ## Singularity
 Follow [this instructions](https://github.com/singularityhub/docker2singularity) for converting Dockers to singularity. 
 ## As part of the Flywheel platform
