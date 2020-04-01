@@ -175,13 +175,13 @@ docker run -ti --rm \
 
 ## Output files (todo, it can change)
 There will be a big `.zip` file with all the outputs, and a bunch of other files:
-* RTP_Output_afq_(datestam).zip: the whole output from the pipeline, zipped.
+* RTP_Output_afq_(datestamp).zip: the whole output from the pipeline, zipped.
 * afq_(datestamp).mat: the classical afq Matlab struct.
 * .tck files: tracts to be visualized with mrTrix's mrView.
 * .obj files: the same tracts, but in obj format. Can be visualized in the browser (for example, directly in Flywheel's output folder) or in macos's explorer.
 * .mif file with the FoDs used in the whole brain tractogram tracking.
 * .nii.gz files (some selected ones): 
-    * bo
+    * b0
     * fa
     * brainMask
     * wmMask
