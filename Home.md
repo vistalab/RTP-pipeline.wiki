@@ -6,6 +6,7 @@ Although this repository is only for the tracking part, the whole solution is co
 This container runs Freesurfer, and a set of other components to create ROIs. 
 
 **Input:** T1 nifti image. 
+
 **Output:** Freesurfer's standard output + a folder with a set of ROIs. Most importantly, it will generate a file called `fs.zip` that is required as an input to RTP-pipeline. `fs.zip` can be created in this container, or 
 if it is required (because we want to create the ROIs manually, for example) it can be created locally. The folder should contain a folder called `fs/` in the base, and nothing else. In the `fs` folder there will be two things:
 1. brainmask.nii.gz, aparc+aseg.nii.gz (required) and other optional files. 
@@ -22,8 +23,11 @@ Main components of the container:
 
 ## RTP-preproc
 This container does the dMRI data preprocessing. 
+
 **Input:** T1 from Freesurfer and the raw dMRI nifti images. 
+
 **Output:** Preprocessed and anatomically aligned dMRI images. 
+
 Main components:
 1. mrTrix (add link and citation)
 2. FSL (add link and citation)
@@ -33,17 +37,22 @@ Main components:
 
 
 
-RTP uses parts of these tools (depending on the selected options):
-1. mrTrix 3 
-2. mrVista, mrDiffusion and AFQ (Vistalab's Vistasoft)
-3. Ensemble Tractography (ET)
-4. LiFE/SIFT2(TODO)
-5. ANTs
+## RTP-pipeline
+This container does the tracking, and obtains the metrics and the profiles.
+Check the [How to use](https://github.com/vistalab/RTP-pipeline/wiki/How-to-use) section for a description of inputs and outputs. 
+
+RTP-pipeline uses parts of these tools (depending on the selected options):
+1. mrTrix 3  (add link and citation)
+2. mrVista, mrDiffusion and AFQ (Vistalab's Vistasoft) (add link and citation)
+3. Ensemble Tractography (ET)  (add link and citation)
+4. LiFE/SIFT2(TODO)  (add link and citation)/(add link and citation)
 
 
-The documentation is in the wiki:
+
+
+## More documentation
 * [Installation](https://github.com/vistalab/RTP-pipeline/wiki/Installation)
-* [Pipeline documentation](https://github.com/vistalab/RTP-pipeline/wiki/Pipeline-steps)
+* [How to use](https://github.com/vistalab/RTP-pipeline/wiki/How-to-use)
 * [Parameter recommendations](https://github.com/vistalab/RTP-pipeline/wiki/Parameter-recommendations): differences in acquisition sequences or subject populations require to use different parameters, in this page we collect the parameters and pipeline versions we used for better results. 
 * [Reporting and citation](reporting-citation) In this wiki page we include examples of how to report and cite RTP and all the included tools, it will change depending on the selected tools. 
 * [TO-DO list](https://github.com/vistalab/RTP-pipeline/wiki/TO-DO)
