@@ -41,7 +41,7 @@ Create the folder (`mkdir $basedir/input/fs`) and paste the file inside.
 ### tractparams
 Create the folder (`mkdir $basedir/input/tractparams`) and paste the file inside. 
 
-Create a comma separated values called `tract_params.csv`. Instruction and example, here. 
+Create a comma separated values called `tract_params.csv`. [Instruction and example, here](https://github.com/vistalab/RTP-pipeline/wiki/How-to-edit-tractparams.csv). 
 
 
 
