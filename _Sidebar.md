@@ -1,6 +1,6 @@
 * [Introduction](Home)
 * [Installation](Installation)
-* [Pipeline Steps](Pipeline-steps)
+* [Pipeline Steps](How-to-use)
 * [Parameter recommendation](Parameter-recommendations)
     * [Siemens HCP MS 2013](HCP-MS)
     * [Siemens HCP SS 2013](HCP-SS)
