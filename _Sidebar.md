@@ -1,6 +1,7 @@
 * [Introduction](Home)
 * [Installation](Installation)
 * [How to use](How-to-use)
+    * [How to edit tractparams.csv] (How-to-edit-tractparams.csv)
 * [Parameter recommendation](Parameter-recommendations)
     * [Siemens HCP MS 2013](HCP-MS)
     * [Siemens HCP SS 2013](HCP-SS)
