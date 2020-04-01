@@ -16,20 +16,34 @@ If you are using Flywheel, there will be a GUI in the web browser and no need to
 ### anatomical
 Create the folder (`mkdir $basedir/input/anatomical`) and paste the file inside. 
 
+`t1w.nii.gz` file coming from rtp-preproc output. 
+
 ### bval
 Create the folder (`mkdir $basedir/input/bval`) and paste the file inside. 
+
+`dwi.bval` file coming from rtp-preproc output. 
 
 ### bvec
 Create the folder (`mkdir $basedir/input/bvec`) and paste the file inside. 
 
+`dwi.bvec`  file coming from rtp-preproc output. 
+
 ### dwi
 Create the folder (`mkdir $basedir/input/dwi`) and paste the file inside. 
+
+`dwi.nii.gz` file coming from rtp-preproc output. 
 
 ### fs
 Create the folder (`mkdir $basedir/input/fs`) and paste the file inside. 
 
+`fs.zip` file coming from freesurfer container output. See home page, it can be created/extended manually.
+
 ### tractparams
 Create the folder (`mkdir $basedir/input/tractparams`) and paste the file inside. 
+
+Create a comma separated values called `tract_params.csv`. Instruction and example, here. 
+
+
 
 
 
